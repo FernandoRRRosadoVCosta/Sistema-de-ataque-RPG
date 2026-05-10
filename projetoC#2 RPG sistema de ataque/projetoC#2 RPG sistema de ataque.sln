@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "projetoC#2 RPG sistema de ataque", "projetoC#2 RPG sistema de ataque.csproj", "{D9B25E01-E161-F5DA-40BC-E657DCA6381B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9B25E01-E161-F5DA-40BC-E657DCA6381B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9B25E01-E161-F5DA-40BC-E657DCA6381B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9B25E01-E161-F5DA-40BC-E657DCA6381B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9B25E01-E161-F5DA-40BC-E657DCA6381B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DEF2AB33-7050-4782-BB7E-2B6A7D5539B1}
+	EndGlobalSection
+EndGlobal
